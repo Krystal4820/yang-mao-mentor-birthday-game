@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe0ef"/>
+      <stop offset="1" stop-color="#b7e8a6"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#g)"/>
+  <g>
+    <g transform="translate(62,66) scale(0.95)"><g fill="#ff9ec4"><ellipse cx="0" cy="-13" rx="8" ry="13"/><ellipse cx="0" cy="-13" rx="8" ry="13" transform="rotate(72)"/><ellipse cx="0" cy="-13" rx="8" ry="13" transform="rotate(144)"/><ellipse cx="0" cy="-13" rx="8" ry="13" transform="rotate(216)"/><ellipse cx="0" cy="-13" rx="8" ry="13" transform="rotate(288)"/></g><circle r="7" fill="#ffe08a"/></g>
+    <g transform="translate(242,234) scale(0.8)"><g fill="#ff9ec4"><ellipse cx="0" cy="-13" rx="8" ry="13"/><ellipse cx="0" cy="-13" rx="8" ry="13" transform="rotate(72)"/><ellipse cx="0" cy="-13" rx="8" ry="13" transform="rotate(144)"/><ellipse cx="0" cy="-13" rx="8" ry="13" transform="rotate(216)"/><ellipse cx="0" cy="-13" rx="8" ry="13" transform="rotate(288)"/></g><circle r="7" fill="#ffe08a"/></g>
+    <g transform="translate(250,72) scale(0.55)"><g fill="#ffb6d5"><ellipse cx="0" cy="-13" rx="8" ry="13"/><ellipse cx="0" cy="-13" rx="8" ry="13" transform="rotate(72)"/><ellipse cx="0" cy="-13" rx="8" ry="13" transform="rotate(144)"/><ellipse cx="0" cy="-13" rx="8" ry="13" transform="rotate(216)"/><ellipse cx="0" cy="-13" rx="8" ry="13" transform="rotate(288)"/></g><circle r="7" fill="#ffe08a"/></g>
+  </g>
+  <text x="150" y="150" text-anchor="middle" dominant-baseline="central" font-family="'Segoe UI',Arial,sans-serif" font-size="120" font-weight="800" fill="#ffffff" stroke="rgba(184,61,118,0.22)" stroke-width="2" paint-order="stroke">2</text>
+  <text x="150" y="270" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="24" font-weight="700" fill="#b83d76" opacity="0.9">2月・春</text>
+</svg>

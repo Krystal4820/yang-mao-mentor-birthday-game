@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>順傑 MENTOR 生日快樂 🐑</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- 飄動的雲朵背景 -->
+  <div class="clouds" aria-hidden="true">
+    <span class="cloud c1">☁️</span>
+    <span class="cloud c2">☁️</span>
+    <span class="cloud c3">☁️</span>
+    <span class="cloud c4">🐑</span>
+    <span class="cloud c5">🐑</span>
+  </div>
+
+  <!-- ================= 第一頁：LOGIN ================= -->
+  <section class="page active" id="page1">
+    <div class="card login-card">
+      <button class="page-reset-btn" data-reset-page="1" title="重置本頁">↺ 本頁重置</button>
+      <div class="sheep-mascot">🐑</div>
+      <h1 class="title-main">順傑（羊毛 MENTOR）<br> 生日快樂</h1>
+      <p class="title-sub">ALWAYS SMILE　順順羊 🐑💛</p>
+
+      <div class="login-box">
+        <label for="loginInput">請輸入密碼</label>
+        <input type="password" id="loginInput" placeholder="請輸入密碼" autocomplete="off" />
+        <button class="btn" id="loginBtn">登入 LOGIN</button>
+        <p class="hint">💡 提示：密碼是「費用申請系統測試機密碼」(YYYYMMDD) <br> 註：今天一日限定解謎日也是羊毛MENTOR你的生日唷！</p>
+        <p class="error-msg" id="loginError"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 第二頁：12 塊拼圖問題 ================= -->
+  <section class="page" id="page2">
+    <div class="card wide-card">      <button class="page-reset-btn" data-reset-page="2" title="重置本頁">↺ 本頁重置</button>      <h2 class="page-title">🐑 解謎拼圖 ・ 12 塊</h2>
+      <p class="page-desc">點開每一塊拼圖，回答問題，找出實體拼圖藏在公司哪裡！</p>
+      <div class="progress-bar"><span id="p2Progress">已解開 0 / 12</span></div>
+      <div class="grid" id="page2Grid"></div>
+      <button class="btn" id="p2NextBtn" style="display:none; margin-top:16px;">繼續 ➜ 輸入 2x2翻牌 密碼</button>
+    </div>
+  </section>
+
+  <!-- ================= 第四頁：12 塊編號 + 線上禮物 ================= -->
+  <section class="page" id="page4">
+    <div class="card wide-card">
+      <button class="page-reset-btn" data-reset-page="4" title="重置本頁">↺ 本頁重置</button>
+      <h2 class="page-title">🧩 對應編號 ・ 12 塊</h2>
+      <p class="page-desc">點開每一塊，輸入實體拼圖上的對應編號，解鎖數字！</p>
+      <div class="progress-bar"><span id="p4Progress">已解鎖 0 / 12</span></div>
+      <div class="grid" id="page4Grid"></div>
+
+      <!-- 新增環節：彩券接龍（解開 12 個數字後才出現） -->
+      <div class="chain-zone" id="p4ChainZone" style="display:none;">
+        <h3 class="chain-title" id="chainTitle"></h3>
+        <p class="chain-desc" id="chainDesc"></p>
+        <div class="progress-bar chain-progress"><span id="chainProgress">已排好 0 / 12</span></div>
+        <div class="chain-order-label">← 小　由小到大　大 →</div>
+        <div class="chain-slots" id="chainSlots"></div>
+        <div class="chain-review-picwrap" id="chainReviewPicWrap" style="display:none;">
+          <img class="chain-review-pic zoomable" id="chainReviewPic" src="images/順向球.png" alt="順向球" />
+          <div class="zoom-hint">👆 點我！可點開圖片放大 / 下載</div>
+        </div>
+      </div>
+
+      <button class="btn secondary" id="p4ChainBtn" style="display:none; margin-top:12px;">🎟️ 彩券接龍（已完成，點我查看）</button>
+      <button class="btn" id="p4NextBtn" style="display:none; margin-top:16px;">繼續 ➜ 輸入 4 位數密碼</button>
+    </div>
+  </section>
+
+  <!-- ================= 第六頁：最終通關 ================= -->
+  <section class="page" id="page6">
+    <div class="card final-card">
+      <button class="page-reset-btn" data-reset-page="6" title="重置本頁">↺ 本頁重置</button>
+      <div class="sheep-mascot bounce">🐑🎉</div>
+      <h1 class="title-main">恭喜解完今天所有環節！</h1>
+      <p class="title-sub">來跟我說「通關密語」，領禮物啦！🎂</p>
+      <button class="btn" id="finalRiddleBtn">通關密語</button>
+      <div class="confetti-note">🎈🎈🎈 生日快樂 🎈🎈🎈</div>
+    </div>
+  </section>
+
+  <!-- ================= 通用彈跳視窗 (Modal) ================= -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modalClose" aria-label="關閉">✕</button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- ================= 圖片放大燈箱 (Lightbox) ================= -->
+  <div class="img-lightbox" id="imgLightbox">
+    <button class="img-lightbox-close" id="imgLightboxClose" aria-label="關閉">✕</button>
+    <div class="img-lightbox-inner">
+      <img id="imgLightboxPic" src="" alt="放大圖片" />
+      <button class="btn" id="imgLightboxDownload" type="button">⬇️ 下載圖片</button>
+    </div>
+  </div>
+
+  <!-- 小小重置按鈕（測試用，長按/連點角落） -->
+  <button class="reset-btn" id="resetBtn" title="重置全部進度">↺ 重置全部進度</button>
+
+  <script src="js/config.js"></script>
+  <script src="js/圖片資料.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

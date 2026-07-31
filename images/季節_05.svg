@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8fe9ff"/>
+      <stop offset="1" stop-color="#2aa8ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#g)"/>
+  <g transform="translate(240,62)">
+    <g stroke="#fff27a" stroke-width="6" stroke-linecap="round"><line x1="0" y1="-40" x2="0" y2="-28"/><line x1="0" y1="28" x2="0" y2="40"/><line x1="-40" y1="0" x2="-28" y2="0"/><line x1="28" y1="0" x2="40" y2="0"/><line x1="-28" y1="-28" x2="-20" y2="-20"/><line x1="20" y1="20" x2="28" y2="28"/><line x1="-28" y1="28" x2="-20" y2="20"/><line x1="20" y1="-20" x2="28" y2="-28"/></g>
+    <circle r="22" fill="#fff27a"/>
+  </g>
+  <path d="M0 250 q 25 -16 50 0 t 50 0 t 50 0 t 50 0 t 50 0 t 50 0" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.7"/>
+  <path d="M0 272 q 25 -16 50 0 t 50 0 t 50 0 t 50 0 t 50 0 t 50 0" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.5"/>
+  <text x="150" y="150" text-anchor="middle" dominant-baseline="central" font-family="'Segoe UI',Arial,sans-serif" font-size="120" font-weight="800" fill="#ffffff" stroke="rgba(11,90,160,0.22)" stroke-width="2" paint-order="stroke">5</text>
+  <text x="150" y="228" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="24" font-weight="700" fill="#0b5aa0" opacity="0.9">5月・夏</text>
+</svg>
